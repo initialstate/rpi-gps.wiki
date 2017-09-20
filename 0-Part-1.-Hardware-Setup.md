@@ -1,6 +1,6 @@
 ![Hardware](img/IMG_0243.jpg)
 
-#Part 1: Hardware Setup and Raspberry Pi Configuration
+# Part 1: Hardware Setup and Raspberry Pi Configuration
 
 - [Equipment](1 Part 1. Equipment)
 - [Raspbbery Pi Setup](2 Part 1. Raspberry Pi Setup)
