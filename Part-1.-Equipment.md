@@ -11,7 +11,7 @@ Here is a list of all the equipment used in this tutorial with purchase links on
 	
 	> NOTE: If you don't have any of the above parts, I recommend purchasing as part of a kit like [Adafruit's starter kit ($99.95)](https://www.adafruit.com/products/2380) or [CanaKit's Ultimate Starter Kit ($99.95)](http://www.canakit.com/raspberry-pi-starter-ultimate-kit.html). This is a more economical way to aquire some re-usable essentials for this and other projects.
 
-####Parts unique to this project:
+#### Parts unique to this project:
 
 - [**Adafruit Ultimate GPS Breakout**](https://www.adafruit.com/products/746) - $39.95
 - [**GPS Antenna (SMA Connector)**](https://www.adafruit.com/products/960) - $12.95
