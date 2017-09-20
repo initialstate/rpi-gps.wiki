@@ -1,6 +1,6 @@
 Since we'll be setting this up using Raspberry Pi's HW UART, we'll only need a simple  4 jumper wire configuration.
 
-###1. Soldering Ultimate GPS Breakout
+### 1. Soldering Ultimate GPS Breakout
 
 The Adafruit Ultimate GPS Breakout board comes with the board, some header pins, and a CR1220 battery holder. You'll need to solder the header pins on to the board for some simple wiring.
 
@@ -10,7 +10,7 @@ The soldered board looks like this:
 
 ![soldered gps breakout board](./img/IMG_0242.jpg)
 
-###2. Wiring the GPS to the Pi
+### 2. Wiring the GPS to the Pi
 
 >**NOTE**: Make sure your Pi is *powered down* for this step.
 
@@ -27,16 +27,16 @@ Wirings:
 
 >Note: RX and TX connections on the GPS and Pi are cross-wired, i.e. TX of one goes to RX of the other and vice-versa.
 
-###3. Connecting the uFL to SMA connector
+### 3. Connecting the uFL to SMA connector
 
 ![uFL to SMA GPS](./img/IMG_0246.jpg)
 
 The Adafruit Ultimate GPS Breakout Board contains a convenient onboard uFL male interface right below the 'V3' lettering. The uFL to CMA adapter should connect directly to this and the antenna will screw into the CMA side of the adapter.
 
-###4. Antenna Placement
+### 4. Antenna Placement
 
 Make sure the Antenna is placed in an area where it has clear line of site to some sky. GPS requires at least 3 satellite fixes in order to triangulate a geographic position and at least 4 to get an altitude deminsion.
 
 ![Antenna interfaces](./img/IMG_0247.jpg)
 
-[<< Part 1. Raspberry Pi Setup](2 Part 1. Raspberry Pi Setup) - [Part 1. Configuring Serial and Testing >>](4 Part 1. Configuring Serial and Testing)
+[<< Part 1. Raspberry Pi Setup](Part-1.-Raspberry-Pi-Setup) - [Part 1. Configuring Serial and Testing >>](Part-1.-Configuring-Serial-and-Testing)
