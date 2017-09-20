@@ -10,4 +10,4 @@ Now that I have everything mounted on this board, I can also easily put it in my
 
 >DISCLAIMER: Don't play with your project while you're driving! Even if you have autopilot. You should always focus first on driving and being safe on the road. I had an assistent with me in the vehicle who helped keep us safe while we moved about the road.
 
-[<< Part 3. Making It Mobile](8 Part 3. Making It Mobile) - [Part 3. Mobile Data >>](10 Part 3. Mobile Data)
+[<< Part 3. Making It Mobile](Part-3.-Making-It-Mobile) - [Part 3. Mobile Data >>](Part-3.-Mobile-Data)
