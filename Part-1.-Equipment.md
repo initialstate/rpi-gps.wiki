@@ -1,6 +1,6 @@
 Here is a list of all the equipment used in this tutorial with purchase links on Adafruit and their current prices as of November 26, 2015 on Adafruit:
 
-####Foundational parts you may already have:
+#### Foundational parts you may already have:
 
 - [**Raspberry Pi 2**](https://www.adafruit.com/products/2358) - $39.95
 - [**WiFi USB Adapter**](https://www.adafruit.com/products/2638) - $12.95
@@ -19,4 +19,4 @@ Here is a list of all the equipment used in this tutorial with purchase links on
 
 	**Total:** $56.85 (plus tax/shipping)
 
-[<< Hardware Setup](0 Part 1. Hardware Setup) - [Part 1: Raspberry Pi Setup >>](2 Part 1. Raspberry Pi Setup)
+[<< Hardware Setup](Part-1.-Hardware-Setup) - [Part 1: Raspberry Pi Setup >>](Part-1.-Raspberry-Pi-Setup)
