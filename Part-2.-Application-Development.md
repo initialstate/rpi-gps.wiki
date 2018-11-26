@@ -4,3 +4,5 @@ We'll be writing an application in Python to parse the NMEA Sentences coming acr
 
 - [Python Application](Part-2.-Python-Application)
 - [Data Streaming](Part-2.-Data-Streaming)
+
+[<< Part 1. Configuring Serial and Testing](Part-1.-Configuring-Serial-and-Testing) - [Part 2. Python Application >>](Part-2.-Python-Application)
