@@ -2,9 +2,9 @@ Now that we have coordinate and altitude data, we'll stream those points to Init
 
 ### 1. Get an Initial State Access Key
 
-If you have an Initial State account, you can go to [https://www.initialstate.com/app/#/account](https://www.initialstate.com/app/#/account?utm_source=github&utm_medium=github&utm_campaign=pi_gps) to get a Streaming Access Key.
+If you have an Initial State account, you can go to your account page to get a Streaming Access Key.
 
-If you don't have an Initial State account, getting one is free and easy. All you need is an email address and a password. You can register at  [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/?utm_source=github&utm_medium=github&utm_campaign=pi_gps).
+If you don't have an Initial State account, getting one is free and easy. All you need is an email address and a password. You can register at  [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Raspberry%20Pi%20GPS%20-%20%5BSU%5D%20-%20Sign%20up).
 
 You're access key will look like this `BbDc3yOCexamplegbmuTBbzu2GSIC1Yq` but will be unique to your account. This is something you won't want to share with anyone else and therefore will be something you'll want to keep out of code should you share your code in a public repository.
 
@@ -60,6 +60,6 @@ When you log in to your Initial State account, you should see a "GPS Tracker" bu
 
 ![Tiles GPS Data Map](https://initialstate.uservoice.com/assets/92868165/MapDrawPath.gif)
 
-More information about the Map Tile including options and keyboard shortcuts can be found at http://support.initialstate.com/knowledgebase/articles/800232-tiles-map-view.
+More information about the Map Tile including options and keyboard shortcuts can be found at [here](https://support.initialstate.com/hc/en-us/articles/360002745412-Data-View-Type-Map?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Raspberry%20Pi%20GPS%20-%20%5BFUS%5D%20-%20Map%20Support).
 
 [<< Part 2. Python Application](Part-2.-Python-Application) - [Part 3. Making It Mobile >>](Part-3.-Making-It-Mobile)
