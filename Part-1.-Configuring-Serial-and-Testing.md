@@ -41,4 +41,6 @@ If you're only seeing a bunch of commas after `$GPGGA` you may not have a GPS Fi
 ##### No output when running `cat /dev/ttyAMA0`
 If `cat /dev/ttyAMA0` doesn't return anything, you may need to try configuring serial again by running the command in Step 1 of this page. If you're sure this is setup correctly and still aren't getting anything. Check your TX/RX wiring. If you have TX <-> TX and RX <-> RX you won't get anything here, likewise, if you don't have the wires connected securly you also won't get anything here. Ensure the Fix LED on the breakout board is flashing.
 
+Also consider trying ttyS0 instead of ttyAMA0 when using Pi Zero W. This goes for the stty and cat commands above.
+
 [<< Part 1. Hardware Configuration](Part-1.-Hardware-Configuration) - [Part 2. Application Development >>](Part-2.-Application-Development)
